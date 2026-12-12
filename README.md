@@ -1,4 +1,4 @@
-# 新国视频剪辑（xinguo-video）
+# xinguo视频剪辑（xinguo-video）
 
 一款基于 **Tauri 2 + Vue 3** 的桌面视频剪辑工具。应用启动后直接进入剪辑器：左侧功能面板、中间预览、右侧属性面板、底部多轨时间线。素材全部保存在本机并在本机处理，不上传服务器；成片由随包的 ffmpeg 在本机合成封装。
 
@@ -11,9 +11,7 @@
 ## 下载与试用
 
 - 试用入口：<https://www.haiai.cc/tool/videoEditor>
-- 下载地址：<https://www.haiai.cc/tool/videoEditor>
-
-> 当前下载地址暂与试用入口使用同一页面，后续拿到独立下载链接时，只需替换上面的「下载地址」一行。
+- 下载地址：<https://www.haiai.cc/file/download/xinguo-window_0.1.0_x64-setup.exe>
 
 ## 功能特性
 
